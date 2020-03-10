@@ -1,0 +1,3 @@
+# IG_Scraper Wiki
+
+Yay my first wiki...
